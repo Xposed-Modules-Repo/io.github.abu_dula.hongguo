@@ -82,7 +82,3 @@
 7. 使用即表示你已阅读并同意以上内容。不接受请立即卸载。
 
 —— 小眠YOLO
-
----
-
-**模块信息**：id `ace-drama-tag` ｜ applicationId `io.github.abu_dula.hongguo` ｜ Modern Xposed API 102 ｜ 适配红果 7.4.3.32（国内版 / Play 版）
